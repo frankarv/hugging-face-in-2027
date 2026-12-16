@@ -8,7 +8,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 
 | # | Episode | Notebook | Video |
 |---|---|---|---|
-| E01 | Transformers 5: what broke | `episodes/E01-transformers-5/` (coming soon) | coming soon |
+| E01 | Transformers 5: what broke | [notebook](episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) | coming soon |
 
 ## Layout
 
