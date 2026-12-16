@@ -27,3 +27,7 @@ Open it in Colab with the badge at the top, or locally:
 ## Credits
 
 Some episodes draw on the openly licensed Hugging Face courses. Where they do, the notebook says so and lists what was changed, as the Apache 2.0 licence requires.
+
+## Licence
+
+Code in this repository is released under the [MIT License](LICENSE). Material adapted from Hugging Face courses keeps its original Apache 2.0 licence, as noted in each notebook.
