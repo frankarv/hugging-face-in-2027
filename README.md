@@ -1,0 +1,29 @@
+# Hugging Face in 2027
+
+Companion notebooks for the **Hugging Face in 2027** YouTube series: current, verified-on-camera tutorials for the Hugging Face ecosystem (Transformers 5, Datasets, fine-tuning, Gradio and Spaces, agents and MCP).
+
+Every notebook states the exact library versions it was verified on, and opens in Google Colab.
+
+## Episodes
+
+| # | Episode | Notebook | Video |
+|---|---|---|---|
+| E01 | Transformers 5: what broke | `episodes/E01-transformers-5/` (coming soon) | coming soon |
+
+## Layout
+
+```
+episodes/E0X-short-name/   one folder per episode: notebook, sample data, assets
+templates/                 the notebook template every episode starts from
+```
+
+## Running a notebook
+
+Open it in Colab with the badge at the top, or locally:
+
+1. Install PyTorch with the command from the selector at pytorch.org for your platform.
+2. Run the first cell, which pins the versions the episode was verified on.
+
+## Credits
+
+Some episodes draw on the openly licensed Hugging Face courses. Where they do, the notebook says so and lists what was changed, as the Apache 2.0 licence requires.
