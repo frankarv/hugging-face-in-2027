@@ -12,6 +12,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 | E02 | Pipelines vs chat models | [notebook](episodes/E02-pipelines-vs-chat/E02_pipelines_vs_chat_models.ipynb) | coming soon |
 | E03 | Tokens and chat templates | [notebook](episodes/E03-tokens-and-chat-templates/E03_tokens_and_chat_templates.ipynb) | coming soon |
 | E04 | Picking and running a model | [notebook](episodes/E04-picking-and-running-a-model/E04_picking_and_running_a_model.ipynb) | coming soon |
+| E05 | Your own dataset | [notebook](episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) | coming soon |
 
 ## Layout
 
