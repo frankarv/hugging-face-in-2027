@@ -10,6 +10,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 |---|---|---|---|
 | E01 | Transformers 5: what broke | [notebook](episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) | coming soon |
 | E02 | Pipelines vs chat models | [notebook](episodes/E02-pipelines-vs-chat/E02_pipelines_vs_chat_models.ipynb) | coming soon |
+| E03 | Tokens and chat templates | [notebook](episodes/E03-tokens-and-chat-templates/E03_tokens_and_chat_templates.ipynb) | coming soon |
 
 ## Layout
 
