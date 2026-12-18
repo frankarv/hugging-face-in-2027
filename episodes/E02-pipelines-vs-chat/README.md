@@ -2,7 +2,7 @@
 
 Notebook: [E02_pipelines_vs_chat_models.ipynb](E02_pipelines_vs_chat_models.ipynb)
 
-Video: coming Fri 18 Dec 2026
+Video: [Watch on YouTube](https://youtu.be/DU4Z5m3aNbY)
 
 Covers: when a small task pipeline (sentiment, named entities) beats a chat model, when a chat model (translation, grounded answers, summaries) is the better tool, what each costs in time, and how each one fails.
 

@@ -10,7 +10,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 | # | Episode | Notebook | Video |
 |---|---|---|---|
 | E01 | Transformers 5: what broke | [notebook](episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) | [▶ watch](https://youtu.be/L55ghiTHz2s) |
-| E02 | Pipelines vs chat models | with the video | out Fri 18 Dec 2026 |
+| E02 | Pipelines vs chat models | [notebook](episodes/E02-pipelines-vs-chat/E02_pipelines_vs_chat_models.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E02-pipelines-vs-chat/E02_pipelines_vs_chat_models.ipynb) | [▶ watch](https://youtu.be/DU4Z5m3aNbY) |
 | E03 | Tokens and chat templates | with the video | out Mon 21 Dec 2026 |
 | E04 | Picking and running a model | with the video | out Wed 23 Dec 2026 |
 | E05 | Your own dataset | with the video | out Fri 25 Dec 2026 |
