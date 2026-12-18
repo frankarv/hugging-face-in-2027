@@ -6,3 +6,9 @@ __pycache__/
 *.safetensors
 wandb/
 support-desk-tickets/
+
+# Credentials: never commit
+client_secret*.json
+token.json
+*.pem
+.env.*
