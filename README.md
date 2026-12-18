@@ -6,19 +6,21 @@ Every notebook states the exact library versions it was verified on, and opens i
 
 ## Episodes
 
+<!-- episodes:start -->
 | # | Episode | Notebook | Video |
 |---|---|---|---|
-| E01 | Transformers 5: what broke | [notebook](episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) | coming soon |
-| E02 | Pipelines vs chat models | [notebook](episodes/E02-pipelines-vs-chat/E02_pipelines_vs_chat_models.ipynb) | coming soon |
-| E03 | Tokens and chat templates | [notebook](episodes/E03-tokens-and-chat-templates/E03_tokens_and_chat_templates.ipynb) | coming soon |
-| E04 | Picking and running a model | [notebook](episodes/E04-picking-and-running-a-model/E04_picking_and_running_a_model.ipynb) | coming soon |
-| E05 | Your own dataset | [notebook](episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) | coming soon |
-| E06 | Fine-tune a small model | [notebook](episodes/E06-fine-tune-a-small-model/E06_fine_tune_a_small_model.ipynb) | coming soon |
-| E07 | Ship it: Gradio and Spaces | [notebook](episodes/E07-ship-it-gradio-and-spaces/E07_ship_it_gradio_and_spaces.ipynb) | coming soon |
-| E08 | Your first agent | [notebook](episodes/E08-your-first-agent/E08_your_first_agent.ipynb) | coming soon |
-| E09 | The same desk in LangChain | [notebook](episodes/E09-langchain/E09_langchain.ipynb) | coming soon |
-| E10 | Agentic RAG | [notebook](episodes/E10-agentic-rag/E10_agentic_rag.ipynb) | coming soon |
-| E11 | MCP: tools any assistant can use | [notebook](episodes/E11-mcp/E11_mcp.ipynb) | coming soon |
+| E01 | Transformers 5: what broke | [notebook](episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E01-transformers-5/E01_transformers_5_what_broke.ipynb) | [▶ watch](https://youtu.be/L55ghiTHz2s) |
+| E02 | Pipelines vs chat models | with the video | out Fri 18 Dec 2026 |
+| E03 | Tokens and chat templates | with the video | out Mon 21 Dec 2026 |
+| E04 | Picking and running a model | with the video | out Wed 23 Dec 2026 |
+| E05 | Your own dataset | with the video | out Fri 25 Dec 2026 |
+| E06 | Fine-tune a small model | with the video | out Mon 28 Dec 2026 |
+| E07 | Ship it: Gradio and Spaces | with the video | out Wed 30 Dec 2026 |
+| E08 | Your first agent | with the video | out Fri 1 Jan 2027 |
+| E09 | The same desk in LangChain | with the video | out Mon 4 Jan 2027 |
+| E10 | Agentic RAG | with the video | out Wed 6 Jan 2027 |
+| E11 | MCP: tools any assistant can use | with the video | out Fri 8 Jan 2027 |
+<!-- episodes:end -->
 
 ## Layout
 

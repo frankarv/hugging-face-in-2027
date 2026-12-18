@@ -2,6 +2,8 @@
 
 Notebook: [E05_your_own_dataset.ipynb](E05_your_own_dataset.ipynb)
 
+Video: coming Fri 25 Dec 2026
+
 Covers: loading a messy helpdesk export with 🤗 Datasets, cleaning it one `map` or `filter` at a time (HTML, junk, auto-replies, duplicates), masking personal data (and checking the masking), adding account and language columns, labelling with E04's Phi-4-mini as a second opinion, reviewing disagreements, a stratified train/test split, a dataset card, and pushing to the Hub.
 
 Data (all synthetic, for a fictional company):

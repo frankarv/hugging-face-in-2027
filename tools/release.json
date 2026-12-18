@@ -1,0 +1,16 @@
+{
+  "_comment": "Release calendar for Season 1. publish_at is when the YouTube video goes public (9:00 AM Phoenix = 16:00 UTC). tools/publish_links.py reads this file.",
+  "episodes": [
+    {"id": "E01", "title": "Transformers 5: what broke", "folder": "E01-transformers-5", "notebook": "E01_transformers_5_what_broke.ipynb", "youtube": "L55ghiTHz2s", "publish_at": "2026-12-17T16:00:00Z"},
+    {"id": "E02", "title": "Pipelines vs chat models", "folder": "E02-pipelines-vs-chat", "notebook": "E02_pipelines_vs_chat_models.ipynb", "youtube": "DU4Z5m3aNbY", "publish_at": "2026-12-18T16:00:00Z"},
+    {"id": "E03", "title": "Tokens and chat templates", "folder": "E03-tokens-and-chat-templates", "notebook": "E03_tokens_and_chat_templates.ipynb", "youtube": "bx2V1s23mnI", "publish_at": "2026-12-21T16:00:00Z"},
+    {"id": "E04", "title": "Picking and running a model", "folder": "E04-picking-and-running-a-model", "notebook": "E04_picking_and_running_a_model.ipynb", "youtube": "scg65hXJbBg", "publish_at": "2026-12-23T16:00:00Z"},
+    {"id": "E05", "title": "Your own dataset", "folder": "E05-your-own-dataset", "notebook": "E05_your_own_dataset.ipynb", "youtube": "UHsS6WJzfnk", "publish_at": "2026-12-25T16:00:00Z"},
+    {"id": "E06", "title": "Fine-tune a small model", "folder": "E06-fine-tune-a-small-model", "notebook": "E06_fine_tune_a_small_model.ipynb", "youtube": "mC5ZHeUlLd0", "publish_at": "2026-12-28T16:00:00Z"},
+    {"id": "E07", "title": "Ship it: Gradio and Spaces", "folder": "E07-ship-it-gradio-and-spaces", "notebook": "E07_ship_it_gradio_and_spaces.ipynb", "youtube": "Hk7NahgQbGw", "publish_at": "2026-12-30T16:00:00Z"},
+    {"id": "E08", "title": "Your first agent", "folder": "E08-your-first-agent", "notebook": "E08_your_first_agent.ipynb", "youtube": "CO1TCxItS08", "publish_at": "2027-01-01T16:00:00Z"},
+    {"id": "E09", "title": "The same desk in LangChain", "folder": "E09-langchain", "notebook": "E09_langchain.ipynb", "youtube": "iOh1KsGxbwM", "publish_at": "2027-01-04T16:00:00Z"},
+    {"id": "E10", "title": "Agentic RAG", "folder": "E10-agentic-rag", "notebook": "E10_agentic_rag.ipynb", "youtube": "QX8QwbEcbCk", "publish_at": "2027-01-06T16:00:00Z"},
+    {"id": "E11", "title": "MCP: tools any assistant can use", "folder": "E11-mcp", "notebook": "E11_mcp.ipynb", "youtube": "0ocNwWiyamI", "publish_at": "2027-01-08T16:00:00Z"}
+  ]
+}
