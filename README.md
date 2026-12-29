@@ -14,7 +14,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 | E03 | Tokens and chat templates | [notebook](episodes/E03-tokens-and-chat-templates/E03_tokens_and_chat_templates.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E03-tokens-and-chat-templates/E03_tokens_and_chat_templates.ipynb) | [▶ watch](https://youtu.be/bx2V1s23mnI) |
 | E04 | Picking and running a model | [notebook](episodes/E04-picking-and-running-a-model/E04_picking_and_running_a_model.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E04-picking-and-running-a-model/E04_picking_and_running_a_model.ipynb) | [▶ watch](https://youtu.be/scg65hXJbBg) |
 | E05 | Your own dataset | [notebook](episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) | [▶ watch](https://youtu.be/UHsS6WJzfnk) |
-| E06 | Fine-tune a small model | with the video | out Mon 28 Dec 2026 |
+| E06 | Fine-tune a small model | [notebook](episodes/E06-fine-tune-a-small-model/E06_fine_tune_a_small_model.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E06-fine-tune-a-small-model/E06_fine_tune_a_small_model.ipynb) | [▶ watch](https://youtu.be/mC5ZHeUlLd0) |
 | E07 | Ship it: Gradio and Spaces | with the video | out Wed 30 Dec 2026 |
 | E08 | Your first agent | with the video | out Fri 1 Jan 2027 |
 | E09 | The same desk in LangChain | with the video | out Mon 4 Jan 2027 |
