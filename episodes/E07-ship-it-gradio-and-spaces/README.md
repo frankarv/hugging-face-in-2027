@@ -2,7 +2,7 @@
 
 Notebook: [E07_ship_it_gradio_and_spaces.ipynb](E07_ship_it_gradio_and_spaces.ipynb)
 
-Video: coming Wed 30 Dec 2026
+Video: [Watch on YouTube](https://youtu.be/Hk7NahgQbGw)
 
 Covers: wrapping the desk's ticket router (the E06 classifier) in a Gradio app, from a four-line `gr.Interface` to a `gr.Blocks` layout; a regex for account IDs and a confidence threshold that sends unsure tickets to a person; calling any Gradio app as an API with `gradio_client`; what changed about Hugging Face Spaces in 2026 (new Gradio Spaces need PRO, free accounts get ZeroGPU); pushing a private Space from Python with a token secret, and what it costs in build time, latency and cold starts.
 
