@@ -16,7 +16,7 @@ Every notebook states the exact library versions it was verified on, and opens i
 | E05 | Your own dataset | [notebook](episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E05-your-own-dataset/E05_your_own_dataset.ipynb) | [▶ watch](https://youtu.be/UHsS6WJzfnk) |
 | E06 | Fine-tune a small model | [notebook](episodes/E06-fine-tune-a-small-model/E06_fine_tune_a_small_model.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E06-fine-tune-a-small-model/E06_fine_tune_a_small_model.ipynb) | [▶ watch](https://youtu.be/mC5ZHeUlLd0) |
 | E07 | Ship it: Gradio and Spaces | [notebook](episodes/E07-ship-it-gradio-and-spaces/E07_ship_it_gradio_and_spaces.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E07-ship-it-gradio-and-spaces/E07_ship_it_gradio_and_spaces.ipynb) | [▶ watch](https://youtu.be/Hk7NahgQbGw) |
-| E08 | Your first agent | with the video | out Fri 1 Jan 2027 |
+| E08 | Your first agent | [notebook](episodes/E08-your-first-agent/E08_your_first_agent.ipynb) · [Colab](https://colab.research.google.com/github/frankarv/hugging-face-in-2027/blob/main/episodes/E08-your-first-agent/E08_your_first_agent.ipynb) | [▶ watch](https://youtu.be/CO1TCxItS08) |
 | E09 | The same desk in LangChain | with the video | out Mon 4 Jan 2027 |
 | E10 | Agentic RAG | with the video | out Wed 6 Jan 2027 |
 | E11 | MCP: tools any assistant can use | with the video | out Fri 8 Jan 2027 |
